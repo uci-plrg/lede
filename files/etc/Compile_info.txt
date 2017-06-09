@@ -1,0 +1,6 @@
+LEDE 17.01-snapshot r3422-b78bcdf619 / 2017-06-02 09:38
+---
+main      2017-06-02 b78bcdf x86: disable X2APIC support for legacy su
+luci      2017-06-02 7f6fc16 luci-mod-admin-full: automatically set dn
+packages  2017-05-29 8844d7e net/mosquitto: bump to 1.4.12 for CVE-201
+routing   2017-04-20 dbbad84 batmand: Provide PKG_MIRROR_HASH for LEDE
