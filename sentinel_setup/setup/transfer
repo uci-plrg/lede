@@ -1,0 +1,2 @@
+scp -r /root/setup rtrimana@128.195.204.132:/home/rtrimana/tmp/temp/LEDE/
+scp -r /etc/config rtrimana@128.195.204.132:/home/rtrimana/tmp/temp/LEDE/
