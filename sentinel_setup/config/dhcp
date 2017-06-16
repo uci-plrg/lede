@@ -34,3 +34,63 @@ config odhcpd 'odhcpd'
 	option leasefile '/tmp/hosts/odhcpd'
 	option leasetrigger '/usr/sbin/odhcpd-update'
 
+# RaspberryPi4
+config host
+        option ip '192.168.1.192'
+        option mac '74:da:38:0d:05:56'
+
+# RaspberryPi2
+config host
+        option ip '192.168.1.191'
+        option mac '74:da:38:0d:05:55'
+
+# RaspberryPi1
+config host
+        option ip '192.168.1.108'
+        option mac '74:da:38:68:72:8a'
+
+# Android Phone
+config host
+        option ip '192.168.1.50'
+        option mac '64:bc:0c:43:3f:40'
+
+# Amcrest Camera 1
+config host
+        option ip '192.168.1.195'
+        option mac '3c:ef:8c:7f:c0:19'
+
+# Amcrest Camera 2
+config host
+        option ip '192.168.1.196'
+        option mac '3c:ef:8c:6f:79:5a'
+
+# iHome Speaker 1
+config host
+        option ip '192.168.1.119'
+        option mac 'c8:d5:fe:e6:ad:96'
+
+# iHome Speaker 2
+config host
+        option ip '192.168.1.234'
+        option mac 'c8:d5:fe:e6:a2:d8'
+
+# ESP board
+config host
+        option ip '192.168.1.222'
+        option mac '18:fe:34:db:59:72'
+
+# Lifx light bulb 1
+config host
+        option ip '192.168.1.126'
+        option mac 'd0:73:d5:12:8e:30'
+
+# Lifx light bulb 2
+config host
+        option ip '192.168.1.232'
+        option mac 'd0:73:d5:02:41:da'
+
+# WeMo
+config host
+        option ip '192.168.1.145'
+        option mac '94:10:3e:36:60:09'
+
