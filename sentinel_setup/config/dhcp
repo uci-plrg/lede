@@ -46,7 +46,7 @@ config host
 
 # RaspberryPi1
 config host
-        option ip '192.168.1.108'
+        option ip '192.168.1.198'
         option mac '74:da:38:68:72:8a'
 
 # Android Phone
@@ -55,14 +55,14 @@ config host
         option mac '64:bc:0c:43:3f:40'
 
 # Amcrest Camera 1
-config host
-        option ip '192.168.1.195'
-        option mac '3c:ef:8c:7f:c0:19'
+#config host
+#        option ip '192.168.1.235'
+#        option mac '3c:ef:8c:7f:c0:19'
 
 # Amcrest Camera 2
-config host
-        option ip '192.168.1.196'
-        option mac '3c:ef:8c:6f:79:5a'
+#config host
+#        option ip '192.168.1.241'
+#        option mac '3c:ef:8c:6f:79:5a'
 
 # iHome Speaker 1
 config host
