@@ -22,6 +22,7 @@ drv_mac80211_init_device_config() {
 	config_add_int beacon_int chanbw frag rts
 	config_add_int rxantenna txantenna antenna_gain txpower distance
 	config_add_boolean noscan ht_coex
+	config_add_boolean proxy_arp disable_dgaf	# Advanced options for Sentinel
 	config_add_array ht_capab
 	config_add_array channels
 	config_add_boolean \
@@ -93,7 +94,16 @@ mac80211_hostapd_setup_base() {
 	[ "$auto_channel" -gt 0 ] && json_get_values channel_list channels
 
 	json_get_vars noscan ht_coex
+	json_get_vars proxy_arp disable_dgaf
 	json_get_values ht_capab_list ht_capab
+
+	# Option "option proxy_arp '<boolean 0/1>'"
+	set_default proxy_arp 0
+	append base_cfg "proxy_arp=$proxy_arp" "$N"
+
+	# Option "option disable_dgaf '<boolean 0/1>'"
+	set_default disable_dgaf 0
+	append base_cfg "disable_dgaf=$disable_dgaf" "$N"
 
 	ieee80211n=1
 	ht_capab=
