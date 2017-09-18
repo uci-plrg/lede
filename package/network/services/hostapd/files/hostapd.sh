@@ -271,7 +271,7 @@ hostapd_set_bss_options() {
 			# "option wpa_psk_file '<file_name>'",
 			# it will be the default key for any devices.
 			# Both options can be defined independently.
-			if [ -e "$key" ]; then
+			if [ -n "$key" ]; then
 				if [ ${#key} -lt 8 ]; then
 					wireless_setup_vif_failed INVALID_WPA_PSK
 					return 1
