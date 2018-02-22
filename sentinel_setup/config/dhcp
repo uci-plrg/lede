@@ -19,8 +19,8 @@ config dnsmasq
 
 config dhcp 'wifi'
 	option interface 'wifi'
-	option start '100'
-	option limit '150'
+	option start '2'
+	option limit '254'
 	option leasetime '48h'
 	#option dhcpv6 'server'
 	#option ra 'server'
@@ -56,13 +56,23 @@ config host
 
 # Amcrest Camera 1
 #config host
-#        option ip '192.168.1.235'
-#        option mac '3c:ef:8c:7f:c0:19'
+        option ip '192.168.1.133'
+        option mac '3c:ef:8c:7f:c0:19'
 
 # Amcrest Camera 2
 #config host
-#        option ip '192.168.1.241'
-#        option mac '3c:ef:8c:6f:79:5a'
+        option ip '192.168.1.134'
+        option mac '3c:ef:8c:6f:79:5a'
+
+# Amcrest Camera 3                          
+config host                                          
+        option ip '192.168.1.91'
+        option mac '9c:8e:cd:0f:e9:d8'
+                                            
+# Amcrest Camera 4                                   
+config host                           
+        option ip '192.168.1.83'            
+        option mac '9c:8e:cd:0f:f1:60'
 
 # iHome Speaker 1
 config host
@@ -74,10 +84,10 @@ config host
         option ip '192.168.1.234'
         option mac 'c8:d5:fe:e6:a2:d8'
 
-# ESP board
-config host
-        option ip '192.168.1.222'
-        option mac '18:fe:34:db:59:72'
+# Blossom Sprinkler                   
+config host                                 
+        option ip '192.168.1.129'     
+        option mac '28:c2:dd:47:17:b6'
 
 # Lifx light bulb 1
 config host
@@ -89,8 +99,8 @@ config host
         option ip '192.168.1.232'
         option mac 'd0:73:d5:02:41:da'
 
-# WeMo
-config host
-        option ip '192.168.1.145'
-        option mac '94:10:3e:36:60:09'
+# Dlink alarm                         
+config host 
+        option ip '192.168.1.4'
+        option mac 'c4:12:f5:de:38:20'
 
