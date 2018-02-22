@@ -1,3 +1,5 @@
+#!/bin/sh
+
 #iptables -vL -t filter
 #iptables -vL -t nat
 #iptables -vL -t mangle
