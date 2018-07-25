@@ -82,7 +82,7 @@ default firewall setup from LEDE, we can do
 UCI when it is initializing the firewall rules when the system is booting up.
 
 10) We need to also create /root/vigilia_setup/register and copy the scripts in
-vigilia_setup/register/version_2 into it. These Shell scripts work with the
+vigilia_setup/register/version_3 into it. These Shell scripts work with the
 Android app that registers and deletes devices to and from the router.
 
 11) Last, we need to copy the setup scripts in vigilia_setup/setup into /setup on
