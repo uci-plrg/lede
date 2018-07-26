@@ -81,7 +81,7 @@ default firewall setup from LEDE, we can do
 "mv /etc/config/firewall /etc/config/firewall.bak" to make it unreadable by LEDE
 UCI when it is initializing the firewall rules when the system is booting up.
 
-10) We need to also create /root/vigilia_setup/register and copy the scripts in
+10) We need to also create /root/vigilia_setup/register and copy the scripts and files in
 vigilia_setup/register/version_3 into it. These Shell scripts work with the
 Android app that registers and deletes devices to and from the router.
 
